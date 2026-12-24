@@ -22,3 +22,12 @@ Workflow: Resume Upload → Text Extraction → Information Processing → Skill
 
 Responsible AI: The system focuses on job-related qualifications, aims to reduce bias, and keeps final hiring decisions under human control.
 
+## 10. Testing
+
+The API can be tested using the interactive Swagger interface:
+
+http://127.0.0.1:8000/docs
+
+Upload a sample PDF resume using the POST /upload endpoint
+to verify PDF text extraction.
+
